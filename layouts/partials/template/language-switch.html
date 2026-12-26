@@ -1,0 +1,5 @@
+{{ $labels := (index hugo.Data site.Language.Lang).labels }}
+<nav class="language-switch" aria-label="{{ $labels.language }}">
+	<a href="{{ "/" | relURL }}" lang="de" hreflang="de" title="Deutsch"{{ if eq site.Language.Lang "de" }} aria-current="true"{{ end }}>DE</a>
+	<a href="{{ "/en/" | relURL }}" lang="en" hreflang="en" title="English"{{ if eq site.Language.Lang "en" }} aria-current="true"{{ end }}>EN</a>
+</nav>

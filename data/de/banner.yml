@@ -1,0 +1,8 @@
+style: "style1 orient-left content-align-left image-position-left fullscreen onload-image-fade-in onload-content-fade-right"
+title: "Christopher Barco"
+subtitle: "Natur- und Erlebnispädagogik, Erwachsenenbildung, Kurse und Camps."
+content: "Ich begleite Kinder, Jugendliche und Erwachsene beim Lernen – am liebsten draussen."
+button:
+  label: "Kontakt"
+  link: "#contact"
+image: "images/banner.jpg"

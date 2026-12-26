@@ -1,0 +1,28 @@
+baseURL = "https://christopherbarco.ch/"
+title = "Christopher Barco"
+theme = "hugo-story"
+disableKinds = ["taxonomy", "term", "section", "RSS"]
+
+# German at /, English at /en/. Texts are in data/de and data/en.
+defaultContentLanguage = "de"
+defaultContentLanguageInSubdir = false
+
+[languages.de]
+  locale = "de-CH"
+  label = "Deutsch"
+  weight = 1
+
+[languages.en]
+  locale = "en"
+  label = "English"
+  weight = 2
+
+[params]
+  image = "images/banner.jpg"
+
+# Only filled-in entries are shown in the footer.
+[params.social]
+  github = ""
+  linkedin = ""
+  instagram = ""
+  email = "ch_barco@hotmail.com"

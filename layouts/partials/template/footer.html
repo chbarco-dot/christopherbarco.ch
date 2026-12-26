@@ -1,0 +1,15 @@
+{{ $labels := (index hugo.Data site.Language.Lang).labels }}
+<footer class="wrapper style1 align-center" id="contact">
+	<div class="inner">
+		<h2>{{ $labels.contact }}</h2>
+		{{ with site.Params.social.email }}<p><a href="mailto:{{ . }}">{{ . }}</a></p>{{ end }}
+		<ul class="icons">
+			{{ range $k, $label := dict "github" "GitHub" "linkedin" "LinkedIn" "instagram" "Instagram" }}
+			{{ with index site.Params.social $k }}<li><a target="_blank" rel="noopener" href="{{ . }}" class="icon brands style2 fa-{{ $k }}"><span class="label">{{ $label }}</span></a></li>{{ end }}
+			{{ end }}
+			{{ with site.Params.social.email }}<li><a href="mailto:{{ . }}" class="icon solid style2 fa-envelope"><span class="label">{{ $labels.email }}</span></a></li>{{ end }}
+		</ul>
+		<p>&copy; {{ now.Year }} {{ site.Title }}. Design: <a href="https://github.com/caressofsteel/hugo-story">Hugo Story</a> / <a href="https://html5up.net">HTML5 UP</a> (CC BY 3.0).
+		<br>{{ $labels.photos }}: Sam Ferrara, Elsa Guyader, Gaétan Meyer, Yevgeniya Tyumina {{ $labels.and }} Ilia Bronskiy {{ $labels.onsite }} <a href="https://unsplash.com">Unsplash</a>.</p>
+	</div>
+</footer>

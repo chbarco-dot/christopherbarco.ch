@@ -1,0 +1,11 @@
+{{ define "main" }}
+	{{ $d := index hugo.Data site.Language.Lang }}
+	{{ partial "template/language-switch" . }}
+	{{ partial "banner" $d.banner }}
+	{{ with $d.spotlight1 }}{{ partial "spotlight" . }}{{ end }}
+	{{ with $d.spotlight2 }}{{ partial "spotlight" . }}{{ end }}
+	{{ with $d.spotlight3 }}{{ partial "spotlight" . }}{{ end }}
+	{{ with $d.items }}{{ partial "items" . }}{{ end }}
+	{{ with $d.gallery }}{{ partial "gallery" . }}{{ end }}
+	{{ partial "template/footer" . }}
+{{ end }}

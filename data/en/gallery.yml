@@ -1,0 +1,9 @@
+title: "Swiss nature"
+style: "style2 medium lightbox onscroll-fade-in"
+content: "Mountains, glaciers and lakes."
+pictures:
+  - {title: "Sea of clouds below the Weisshorn", image: "images/banner.jpg", thumb: "images/gallery/banner.jpg", button: "View"}
+  - {title: "Mountain lake in morning mist", image: "images/bergsee.jpg", thumb: "images/gallery/bergsee.jpg", button: "View"}
+  - {title: "Mountain ridge", image: "images/berggrat.jpg", thumb: "images/gallery/berggrat.jpg", button: "View"}
+  - {title: "Glacier near Zermatt", image: "images/gletscher.jpg", thumb: "images/gallery/gletscher.jpg", button: "View"}
+  - {title: "Evening at Riffelsee", image: "images/riffelsee.jpg", thumb: "images/gallery/riffelsee.jpg", button: "View"}

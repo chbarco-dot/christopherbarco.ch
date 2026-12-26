@@ -1,0 +1,9 @@
+title: "Schweizer Natur"
+style: "style2 medium lightbox onscroll-fade-in"
+content: "Berge, Gletscher und Seen."
+pictures:
+  - {title: "Nebelmeer am Weisshorn", image: "images/banner.jpg", thumb: "images/gallery/banner.jpg", button: "Ansehen"}
+  - {title: "Bergsee im Morgennebel", image: "images/bergsee.jpg", thumb: "images/gallery/bergsee.jpg", button: "Ansehen"}
+  - {title: "Berggrat", image: "images/berggrat.jpg", thumb: "images/gallery/berggrat.jpg", button: "Ansehen"}
+  - {title: "Gletscher bei Zermatt", image: "images/gletscher.jpg", thumb: "images/gallery/gletscher.jpg", button: "Ansehen"}
+  - {title: "Abend am Riffelsee", image: "images/riffelsee.jpg", thumb: "images/gallery/riffelsee.jpg", button: "Ansehen"}

@@ -1,0 +1,8 @@
+style: "style1 orient-left content-align-left image-position-left fullscreen onload-image-fade-in onload-content-fade-right"
+title: "Christopher Barco"
+subtitle: "Nature and outdoor education, adult education, courses and camps."
+content: "I help children, teenagers and adults learn – preferably outdoors."
+button:
+  label: "Contact"
+  link: "#contact"
+image: "images/banner.jpg"
